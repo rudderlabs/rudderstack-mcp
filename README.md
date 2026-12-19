@@ -63,7 +63,9 @@ See [`examples/.mcp.json`](examples/.mcp.json) for the corresponding JSON config
 
 ### ChatGPT
 
-Until RudderStack is in the ChatGPT app directory, add it as a custom MCP server: open **Plugins**, select **+**, choose **Add custom MCP server**, name it `RudderStack`, enter `https://mcp.rudderstack.com/mcp`, choose OAuth, then sign in to RudderStack. If the option is missing, turn on **Developer mode** under **Settings → Security and Login**, or ask your workspace admin to allow custom MCP servers. See OpenAI's guide: [Connecting custom MCP servers in ChatGPT](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt).
+Add the [RudderStack plugin](https://chatgpt.com/plugins/plugin_asdk_app_6aebf323cd988191908f165b9d1aba1e) from the ChatGPT plugin directory, then sign in to RudderStack.
+
+To connect without the plugin, add RudderStack as a custom MCP server: open **Plugins**, select **+**, choose **Add custom MCP server**, name it `RudderStack`, enter `https://mcp.rudderstack.com/mcp`, choose OAuth, then sign in to RudderStack. If the option is missing, turn on **Developer mode** under **Settings → Security and Login**, or ask your workspace admin to allow custom MCP servers. See OpenAI's guide: [Connecting custom MCP servers in ChatGPT](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt).
 
 ### Codex
 
